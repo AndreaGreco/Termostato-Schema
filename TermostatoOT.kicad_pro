@@ -430,7 +430,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.127,
+        "clearance": 0.3,
         "diff_pair_gap": 0.254,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.1524,
@@ -440,14 +440,14 @@
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.254,
-        "via_diameter": 0.6858,
-        "via_drill": 0.3302,
+        "track_width": 0.2,
+        "via_diameter": 0.9,
+        "via_drill": 0.4,
         "wire_width": 6
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.4,
         "diff_pair_gap": 0.254,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.1524,
@@ -457,9 +457,9 @@
         "name": "Analog",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.4,
-        "via_diameter": 0.6858,
-        "via_drill": 0.3302,
+        "track_width": 0.6,
+        "via_diameter": 0.9,
+        "via_drill": 0.4,
         "wire_width": 6
       },
       {
@@ -475,7 +475,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.8,
-        "via_diameter": 0.8,
+        "via_diameter": 0.9,
         "via_drill": 0.4,
         "wire_width": 6
       }
@@ -484,9 +484,7 @@
       "version": 3
     },
     "net_colors": null,
-    "netclass_assignments": {
-      "/ESP32/PHOTO_SENSOR_OUT": "Analog"
-    },
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -548,22 +546,6 @@
     [
       "2be09c8b-01c6-4819-8542-ec6d62ad37df",
       ""
-    ],
-    [
-      "8d59178d-4d01-465d-87d8-a26b79798340",
-      "ESP32"
-    ],
-    [
-      "2d0599ef-ab56-4bbe-b29e-29d1059af009",
-      "Periperals"
-    ],
-    [
-      "0825f2bc-0ea8-40b9-95e4-c9fd7fe01853",
-      "OpenTherm"
-    ],
-    [
-      "46ad9001-45ce-4a2d-bc0a-3672e95ef444",
-      "PowerSupply"
     ]
   ],
   "text_variables": {}
