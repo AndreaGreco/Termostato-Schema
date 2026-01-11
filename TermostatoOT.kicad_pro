@@ -59,25 +59,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        "items_not_allowed|113362444|122224416|2400c0f7-ebd2-43d3-9581-6a829a8b1cf2|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|113362444|122224416|c4762fcd-c598-4453-a0d1-c8f3b7f0d03c|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|113362452|73224420|1b5a5b86-9832-481d-b9ff-d78699793ef3|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|113362452|73224420|c6fd08de-f48c-4c7f-8a99-fea5e8b8a022|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|123762430|112624407|97b5d777-0bf5-4a2d-9e41-224fe91b9be9|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|123762430|112624407|ed827d6d-2077-496c-b1e7-9ea525727074|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|123762430|82624407|773232a7-6a88-4fe7-9adb-cec1e542bb63|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|123762430|82624407|9cfeb178-2fb0-4766-997d-2d8d9628d8bc|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|125063034|86710000|9d78c223-6381-4b1e-b88a-b86fedf86838|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|176762430|112624407|a70290d5-965b-4368-a86f-7b02ada9d43b|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|176762430|112624407|bbb3549d-a1a2-4dc0-a028-2d0544765eb5|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|176762430|82624407|5a2a1809-5871-4885-93c3-3f542cffd915|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|176762430|82624407|b353af67-5235-4e38-925f-05e942196cce|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|187362431|122224408|66bbda56-b686-479f-81ef-f4f5f6cab41a|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|187362431|122224408|8e1d42fb-4033-4407-930f-fe027a69cbb4|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|187362452|73224420|7d5e3257-c1b5-42be-acbf-5cc7ee1e25b1|00000000-0000-0000-0000-000000000000",
-        "items_not_allowed|187362452|73224420|fd133ae1-8a3b-45dd-8f76-2dfa784d8309|00000000-0000-0000-0000-000000000000"
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -88,16 +70,19 @@
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
         "courtyards_overlap": "error",
+        "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
         "drill_out_of_range": "error",
         "duplicate_footprints": "warning",
         "extra_footprint": "warning",
         "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
         "hole_near_hole": "error",
+        "hole_to_hole": "error",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
@@ -108,9 +93,11 @@
         "lib_footprint_mismatch": "warning",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "ignore",
         "missing_footprint": "warning",
         "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "ignore",
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
@@ -122,10 +109,13 @@
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
         "text_height": "warning",
+        "text_on_edge_cuts": "error",
         "text_thickness": "warning",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
+        "track_angle": "error",
         "track_dangling": "warning",
+        "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
         "unconnected_items": "error",
@@ -140,14 +130,15 @@
         "min_clearance": 0.09,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
+        "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.0,
         "min_microvia_drill": 0.0,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
-        "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
+        "min_text_height": 1.0,
+        "min_text_thickness": 0.16,
         "min_through_hole_diameter": 0.2,
         "min_track_width": 0.09,
         "min_via_annular_width": 0.1,
@@ -159,10 +150,11 @@
       },
       "teardrop_options": [
         {
-          "td_onpadsmd": true,
+          "td_onpthpad": true,
           "td_onroundshapesonly": false,
+          "td_onsmdpad": true,
           "td_ontrackend": false,
-          "td_onviapad": true
+          "td_onvia": true
         }
       ],
       "teardrop_parameters": [
@@ -204,6 +196,7 @@
         0.0,
         0.09,
         0.127,
+        0.1979,
         0.254,
         0.508,
         0.762
@@ -453,10 +446,15 @@
       "duplicate_sheet_names": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "warning",
       "global_label_dangling": "warning",
       "hier_label_mismatch": "error",
       "label_dangling": "error",
+      "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
@@ -469,9 +467,15 @@
       "pin_not_driven": "error",
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "similar_label_and_power": "warning",
       "similar_labels": "warning",
+      "similar_power": "warning",
       "simulation_model_issue": "ignore",
+      "single_global_label": "warning",
       "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
@@ -483,13 +487,13 @@
   },
   "meta": {
     "filename": "TermostatoOT.kicad_pro",
-    "version": 1
+    "version": 3
   },
   "net_settings": {
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.127,
+        "clearance": 0.2,
         "diff_pair_gap": 0.254,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.1524,
@@ -498,6 +502,7 @@
         "microvia_drill": 0.3302,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.254,
         "via_diameter": 0.6858,
@@ -505,36 +510,39 @@
         "wire_width": 6
       },
       {
-        "bus_width": 12,
-        "clearance": 0.1565,
+        "clearance": 0.2,
         "diff_pair_gap": 0.254,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.1524,
-        "line_style": 0,
-        "microvia_diameter": 0.6858,
+        "microvia_diameter": 0.6,
         "microvia_drill": 0.3302,
-        "name": "MICRO_SD",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "name": "SPI",
+        "pcb_color": "rgb(255, 255, 56)",
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1565,
+        "track_width": 0.1979,
         "via_diameter": 0.15,
-        "via_drill": 0.25,
-        "wire_width": 6
+        "via_drill": 0.3
       }
     ],
     "meta": {
-      "version": 3
+      "version": 4
     },
     "net_colors": null,
     "netclass_assignments": {
-      "/SD_CLK": "MICRO_SD",
-      "/SD_CMD": "MICRO_SD",
-      "/SD_D0": "MICRO_SD",
-      "/SD_D1": "MICRO_SD",
-      "/SD_D2": "MICRO_SD",
-      "/SD_D3": "MICRO_SD",
-      "/SD_DET_A": [
-        "MICRO_SD"
+      "/SPI_CLK": [
+        "SPI"
+      ],
+      "/SPI_MISO": [
+        "SPI"
+      ],
+      "/SPI_MOSI": [
+        "SPI"
+      ],
+      "Net-(U6-GPIO18)": [
+        "SPI"
+      ],
+      "Net-(U6-GPIO23)": [
+        "SPI"
       ]
     },
     "netclass_patterns": []
@@ -544,10 +552,10 @@
       "gencad": "",
       "idf": "",
       "netlist": "../../../../../../",
-      "plot": "",
+      "plot": "Gerber/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "TermostatoOT.step",
+      "step": "TermostatoOT.stl",
       "svg": "",
       "vrml": ""
     },
@@ -555,7 +563,7 @@
   },
   "schematic": {
     "annotate_start_num": 0,
-    "bom_export_filename": "",
+    "bom_export_filename": "bom/kicad_bom.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -580,19 +588,19 @@
           "group_by": true,
           "label": "Value",
           "name": "Value",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "Footprint",
           "name": "Footprint",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -601,15 +609,58 @@
           "show": true
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "DNP",
           "name": "${DNP}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": true,
+          "label": "MOUSER",
+          "name": "MOUSER",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser",
+          "name": "Mouser",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Descrizione",
+          "name": "Description",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
-      "name": "Grouped By Value",
+      "include_excluded_from_bom": false,
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -652,6 +703,7 @@
     },
     "page_layout_descr_file": "",
     "plot_directory": "Schemi Elettrici/",
+    "space_save_all_events": true,
     "spice_adjust_passive_values": false,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",

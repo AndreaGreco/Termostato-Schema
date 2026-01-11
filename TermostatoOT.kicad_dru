@@ -89,3 +89,9 @@
 (rule "Pad to Track clearance)"
 	(constraint clearance (min 0.2mm))
 	(condition "A.isPlated() && B.Type == 'track'"))
+
+(rule "Courtyard >= 3mm dal bordo scheda"
+  (constraint edge_clearance
+    (min 3mm)
+  )
+)
